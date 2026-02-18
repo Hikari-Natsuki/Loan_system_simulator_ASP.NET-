@@ -38,7 +38,7 @@ namespace PrestaYa.Developer.Service
                     DateOnly.FromDateTime(DateTime.Now),
                     total_debt, 
                     total_debt, 
-                    "Pending"
+                    "PENDING"
                 );
 
                 _context.LoanDB.Add(loanMod);
